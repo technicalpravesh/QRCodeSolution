@@ -1,0 +1,36 @@
+Request: Array
+(
+    [type] => Array
+        (
+            [0] => url
+            [1] => url
+            [2] => url
+            [3] => url
+        )
+
+    [destination] => Array
+        (
+            [0] => abc.com
+            [1] => abc.in
+            [2] => abc.org
+            [3] => abc.net
+        )
+
+    [project] => Array
+        (
+            [0] => N
+            [1] => N
+            [2] => N
+            [3] => N
+        )
+
+    [custom] => Array
+        (
+            [0] => qr
+            [1] => qr
+            [2] => qr
+            [3] => qr
+        )
+
+)
+

@@ -1,0 +1,19 @@
+<IfModule mod_rewrite.c>
+
+RewriteEngine On
+RewriteBase /
+
+DirectoryIndex index.php
+
+# QR Redirect
+RewriteRule ^r/([^/]+)/?$ r.php?id=$1 [L,QSA]
+
+# Existing files and folders
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Homepage
+RewriteRule . index.php [L]
+
+</IfModule>
